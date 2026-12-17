@@ -1,0 +1,5 @@
+﻿.aws-sam/
+*.csv
+*.pem
+.env
+__pycache__/
